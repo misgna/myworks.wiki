@@ -1,8 +1,5 @@
-Welcome to the myworks wiki!
-## Apache Pig
-Apache Pig is one of efficient way to preprocess your data on distributed system or local machine.
-The main advantage of Pig is, it provides a platform to write simple scripts that uses MapReduce programming paradigm. 
-On my work, I am going to use Apache Hadoop as a platform to process my dataset and to run Apache Pig and Mahout over it.
+Techonolgy
+In this work, I am going to use technologies commonly used for Big Data analysis. Apache Hadoop a platform that provides HDFS and MapReduce, Apache Pig a platform that provides a simple data processing program to use MapReduce implementation of Hadoop and Apache Mahout, a machine learning tool that uses MapReduce implementation. Apache Pig and Mahout runs over Hadoop.
 
 ###Part 1: Collecting tags
 By extracting business_id and categories from each business a new transaction is created. A transaction will have the following description:
