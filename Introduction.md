@@ -23,6 +23,7 @@ As you have seen from the above we have list of transactions. To get co-occurred
 
 After running the above command 3 directories and 1 file will be created. fList file contains all tags and their frequency sorted in descending order that supports the minimum threshold. And frequentpatterns directory contains a file(starts with part-r|m-00000) which has frequent itemsets with their frequency.
 I classified the itemsets into five categories.
+
 To check out top 10 results:
 
 `mahout seqdumper -i patterns/frequentpatterns/part-r-00000 -n 10`
