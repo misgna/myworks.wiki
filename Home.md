@@ -6,6 +6,8 @@ On my work, I am going to use Apache Hadoop as a platform to process my dataset 
 
 ###Part 1: Collecting tags(Co-occurrence of tags)
 By extracting business_id and categories from each business a new transaction is created. A transaction will have the following description:
+
 `C7ocuI_OEIsSCCMbXO9E9g	"Department Stores","Fashion","Shopping"`
+
 The first entry is business_id and the next list of entries are tags.
 The Apache Pig script is available [here](https://github.com/misgna/myworks/blob/master/business_tags.pig).
