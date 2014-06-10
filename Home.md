@@ -1,4 +1,4 @@
-Techonolgy
+###Techonolgy
 In this work, I am going to use technologies commonly used for Big Data analysis. Apache Hadoop a platform that provides HDFS and MapReduce, Apache Pig a platform that provides a simple data processing program to use MapReduce implementation of Hadoop and Apache Mahout, a machine learning tool that uses MapReduce implementation. Apache Pig and Mahout runs over Hadoop.
 
 ###Part 1: Collecting tags
