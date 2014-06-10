@@ -1,5 +1,5 @@
 ###Techonolgy
-In this work, I am going to use technologies commonly used for Big Data analysis. Apache Hadoop a platform that provides HDFS and MapReduce, Apache Pig a platform that provides a simple data processing program to use MapReduce implementation of Hadoop and Apache Mahout, a machine learning tool that uses MapReduce implementation. Apache Pig and Mahout runs over Hadoop.
+In this work, I am going to use technologies commonly used for Big Data analysis. [Apache Hadoop](http://hadoop.apache.org/) a platform that provides HDFS and MapReduce, [Apache Pig](http://pig.apache.org/) a platform that provides a simple data processing program to use MapReduce implementation of Hadoop and [Apache Mahout](https://mahout.apache.org/), a machine learning tool that uses MapReduce implementation. Apache Pig and Mahout runs over Hadoop.
 
 ###Part 1: Collecting tags
 By extracting business_id and categories from each business a new transaction is created. A transaction will have the following description:
