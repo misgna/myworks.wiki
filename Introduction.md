@@ -11,7 +11,7 @@ The Apache Pig script is available [here](https://github.com/misgna/myworks/blob
 ###Part 2: Co-occurrence of tags
 As you have seen from the above we have list of transactions. To get co-occurred tags we need to apply frequent item mining algorithms. The common algorithms are apriori and frequent pattern growth algorithm. Since I am using Mahout and Hadoop, I will use frequent pattern growth algorithm which is implemented in Mahout. Here is the command to run the Mahout frequent pattern growth algorithm
 
-`mahout fpg -i tags -o patterns -k 50 -method mapreduce -regex '[\, ]' -s 2`
+`mahout fpg -i tags -o patterns -k 50 -method mapreduce -regex '[\,]' -s 2`
 
 * fpg stands for frequent pattern growth algorithm
 * -i is input file
