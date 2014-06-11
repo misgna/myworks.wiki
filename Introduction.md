@@ -32,5 +32,5 @@ The output of the above Mahout command looks like:
 
 `Key: afghan: Value: ([restaurants, afghan],5), ([restaurants, indian, pakistani, afghan],2)`
 
-This result shows tags that appeared with a given key and their frequency. For example, the above result can be described as the following: afgan appeared with restaurants 5 times and it appeared with restaurants, indian, and pakistani at the same time twice. The whole result is available [here](https://github.com/misgna/myworks/blob/master/frequentpatterns).
+This result shows tags that appeared with a given key and their frequency. For example, the above result can be described as the following: afgan appeared with restaurants 5 times and it appeared with restaurants, indian, and pakistani at the same time twice. The whole result is available [here](https://github.com/misgna/myworks/blob/master/frequentpatterns). 
 
