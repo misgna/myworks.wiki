@@ -26,4 +26,11 @@ I classified the itemsets into five categories.
 
 To check out top 10 results:
 
-`mahout seqdumper -i patterns/frequentpatterns/part-r-00000 -n 10`
+`mahout seqdumper -i patterns/frequentpatterns/part-r-00000`
+
+The output of the above Mahout command looks like:
+`Key: Soccer: Value: ([Active Life, Soccer],3)`
+
+This result shows tags that appeared with a given key and frequency. 
+
+https://github.com/misgna/myworks/blob/master/frequentpatterns
