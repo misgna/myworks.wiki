@@ -34,3 +34,8 @@ The output of the above Mahout command looks like:
 
 This result shows tags that appeared with a given key and their frequency. For example, the above result can be described as the following: afgan appeared with restaurants 5 times and it appeared with restaurants, indian, and pakistani at the same time twice. The whole result is available [here](https://github.com/misgna/myworks/blob/master/frequentpatterns). 
 
+###Part 3: Association Rule
+The above result gives frequent tag set and their frequency. I want to categorize the tags into five categories(restaurant, accommodation, sport centre, entertainment and transportation). As it is stated above, Mahout FPG stores the result as key and value. Key is the tag and value is tags that appear with key and their frequency of appearance together. So, what I did is I look for a key 'restaurant' and take all the values and compare their confidence. 
+
+It is possible a tag to appear in multiple categories but it may not be distinguish a category well. Then I decided a tag should be in one category. When there is a tag appeared in multiple categories I checked it's confidence. Based on its confidence a tag will be categorized into the five categories or will be removed if it is neutral. The source code is available here as well as the result is also here.
+
