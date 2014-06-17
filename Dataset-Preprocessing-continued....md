@@ -6,3 +6,9 @@ Basic steps I followed to remove stop words from the reviews:
 * tokenize reviews
 * remove stop words
 * store list of words for each business
+
+### Part 5: Sentiment Analysis
+I classified the reviews as positive and negative. In the dataset, there are ratings and reviews. I did this classification in two different ways. 
+
+1. Using ratings: I classified the reviews as positive if the rating is bigger than 3, negative if it is less than 3 and neutral if it is 3.
+2. Using positive and negative look-up dictionary: I downloaded positive and negative opinion words and check if a review contains a word from the positive or negative dictionary. 
