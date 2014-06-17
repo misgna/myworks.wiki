@@ -49,4 +49,3 @@ accomodation = ['travel', 'hotels', 'services', 'event planning', 'event spaces'
 
 sport = ['gyms', 'fitness', 'instruction', 'trainers', 'boot camps', 'sports clubs']
 transport = ['transportation','airport shuttles','taxis', 'limos','airlines','public transportation']`
-
