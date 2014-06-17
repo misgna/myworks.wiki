@@ -1,0 +1,2 @@
+### Part 4: Computing co-occurrence from comments(reviews)
+I followed the same step to compute co-occurrence of words from reviews. In this part I removed stop words. I downloaded stop words from [google code](https://code.google.com/p/stop-words/)
