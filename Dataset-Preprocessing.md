@@ -39,3 +39,13 @@ The above result gives frequent tag set and their frequency. I want to categoriz
 
 It is possible a tag to appear in multiple categories but it may not be distinguish a category well. Then I decided a tag should be in one category. When there is a tag appeared in multiple categories I checked it's confidence. Based on its confidence a tag will be categorized into the five categories or will be removed if it is neutral. The source code is available [here](https://github.com/misgna/myworks/blob/master/association_rule.py) as well as the result is also [here](https://github.com/misgna/myworks/blob/master/association_rule_result.txt).
 
+In this work, co-occurrence tags are taken if they have at least 0.5 confidence. Here are the tags I selected from all the tags to define a business category
+`restaurants = ['restaurants', 'nightlife', 'sandwiches', 'brunch',  'american (traditional)', 'american (new)', 'pizza', 'fast food',' mexican, bars', 'chinese', 'sports bars', 'breakfast', 'mediterranean', 'japanese', 'delis', 'tex-mex', 'chicken wings', 'salad', 'buffets', 'barbeque', 'asian fusion', 'bagels', 'steakhouses', 'diners', 'sushi bars', 'hot dogs', 'burgers', 'lounges']
+
+entertainment = ['entertainment', 'arts', 'music venues', 'performing arts', 'cinema', 'art galleries', 'festivals', 'arenas', 'stadiums', 'blues', 'arcades', 'wineries', 'casinos']
+
+accomodation = ['travel', 'hotels', 'services', 'event planning', 'event spaces', 'venues', 'resorts', 'breakfast', 'bed', 'hot air balloons', 'horseback riding', 'campgrounds']
+
+sport = ['gyms', 'fitness', 'instruction', 'trainers', 'boot camps', 'sports clubs']
+transport = ['transportation','airport shuttles','taxis', 'limos','airlines','public transportation']`
+
