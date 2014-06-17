@@ -50,3 +50,5 @@ In this work, co-occurrence tags are taken if they have at least 0.5 confidence.
 `sport = ['gyms', 'fitness', 'instruction', 'trainers', 'boot camps', 'sports clubs']`
 
 `transport = ['transportation','airport shuttles','taxis', 'limos','airlines','public transportation']`
+
+Using the above tags I classified the tags into six categories. From 15,585 business only 7,256 business are classified into the five categories the rest are classified into others. The categories code is available [here](https://github.com/misgna/myworks/blob/master/category.py). To check the result of the code click [here](https://github.com/misgna/myworks/blob/master/category_result.txt).
