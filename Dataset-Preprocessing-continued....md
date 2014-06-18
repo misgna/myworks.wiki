@@ -1,11 +1,7 @@
 ### Part 4: Computing co-occurrence from comments(reviews)
-I downloaded list of stop words from [google code](https://code.google.com/p/stop-words/). There are three links listed on the [google code page](https://code.google.com/p/stop-words/). I downloaded the [latest version](http://tonyb.sk/_my/ir/stop-words-collection-2014-02-24.zip).
-
-Basic steps I followed to remove stop words from the reviews:
-* load business_id and reviews
-* tokenize reviews
-* remove stop words
-* store list of words for each business
+Here are the steps I followed when I compute co-occurrence for reviews:
+* Extract business_id, stars and review from review file using [Pig](https://github.com/misgna/myworks/blob/master/review_rating.pig).
+* Tokenize and remove stop words from the reviews using [Python](https://github.com/misgna/myworks/blob/master/tags_from_review.py). I used [NLTK](http://www.nltk.org)
 
 ### Part 5: Sentiment Analysis
 I classified the reviews as positive and negative. In the dataset, there are ratings and reviews. I did this classification in two different ways. 
