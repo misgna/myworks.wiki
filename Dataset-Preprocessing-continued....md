@@ -8,3 +8,6 @@ I classified the reviews as positive and negative. In the dataset, there are rat
 
 1. Using ratings: I classified the reviews as positive if the rating is bigger than 3, negative if it is less than 3 and neutral if it is 3.
 2. Using positive and negative look-up dictionary: I downloaded positive and negative [opinion words](http://www.cs.uic.edu/~liub/FBS/opinion-lexicon-English.rar) and check if a review contains a word from the positive or negative dictionary. 
+
+### Part 6: Keyword from reviews
+To extract keywords from
