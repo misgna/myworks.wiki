@@ -10,4 +10,4 @@ I classified the reviews as positive and negative. In the dataset, there are rat
 2. Using positive and negative look-up dictionary: I downloaded positive and negative [opinion words](http://www.cs.uic.edu/~liub/FBS/opinion-lexicon-English.rar) and check if a review contains a word from the positive or negative dictionary. 
 
 ### Part 6: Keyword from reviews
-To extract keywords from reviews I did POS tagging and extract adverbs, verbs and adjectives. I got list of intensifiers and features from reviews rated as 5. Check out the raw result.
+To extract keywords from reviews I did POS tagging and extract adverbs, verbs and adjectives. I got list of intensifiers and features from reviews rated as 5. Check out the raw [result](https://github.com/misgna/myworks/blob/master/pos_tagging_result).
