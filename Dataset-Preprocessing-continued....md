@@ -7,10 +7,10 @@ Here are the steps I followed when I compute co-occurrence for reviews:
 I classified the reviews as positive and negative. In the dataset, there are ratings and reviews. I did this classification in two different ways. 
 
 1. Using ratings: I classified the reviews as positive if the rating is bigger than or equal to 3, negative otherwise.
-2. Using positive and negative look-up dictionary: I downloaded positive and negative opinion words from [Bing Liu website](http://www.cs.uic.edu/~liub/FBS/opinion-lexicon-English.rar) and check if a review contains a word from the positive or negative dictionary. I compared the number of positive and negative words appearance in a review.
+2. Using positive and negative look-up dictionary: I downloaded positive and negative opinion words from [Bing Liu](http://www.cs.uic.edu/~liub/FBS/opinion-lexicon-English.rar) and check if a review contains a word from the positive or negative dictionary. I compared the number of positive and negative words appearance in a review.
 
-At last, I compared the two above results and the accuracy is 98%. The accuracy is computed as the following:
-count number of positive opinions appeared in a review and store it in posCount and negative opinions in negCount. If the number of positive opinion words appearance is greater than half of negative opinion words appearance so then it's rating is greater than or equal to 3 otherwise it's rating is less than or equal to 2
+At last, I compared the two above results and the accuracy is 85%. The accuracy is computed as the following:
+count number of positive opinions appeared in a review and store it in posCount and negative opinions in negCount. If the number of positive opinion words appearance is greater than  negative opinion words appearance so then it's rating is greater than or equal to 3 otherwise it's rating is less than or equal to 2
 
 ### Part 6: Keyword from reviews
 To extract keywords from reviews I did POS tagging and extract adverbs, verbs and adjectives. I got list of intensifiers and features from reviews rated as 5. Check out the raw [result](https://github.com/misgna/myworks/blob/master/pos_tagging_result).
