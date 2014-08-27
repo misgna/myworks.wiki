@@ -1,0 +1,1 @@
+Opinions are Extracted in the following way
