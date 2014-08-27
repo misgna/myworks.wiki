@@ -5,3 +5,9 @@ I extract aspects/features from the reviews as it is used on [Hu[2004]](http://d
 1. POS Tagging: Extract words which are noun and noun phrases
 2. Create transaction file
 3. Generate frequent itemsets with minimum support 1%
+
+As a result, I found few aspects because of the minimum support. There are 780,502 transactions and less frequent aspects so it will be less than the threshold. 
+
+As it is shown in the [result](https://github.com/misgna/myworks/blob/master/frequentfeatures), I found only 10 aspects.
+`time, restaurant, order, thing, service, men, food, place, staff, price`
+But there are more features to be added to the above list. The first approach it to lower the minimum support.
