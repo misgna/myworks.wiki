@@ -1,0 +1,1 @@
+Aspects are extracted from reviews in the following way
