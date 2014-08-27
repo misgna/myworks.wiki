@@ -9,3 +9,5 @@ User reputation is built based on the following criteria:
 
 The [result](https://github.com/misgna/myworks/blob/master/user_reputation) is in the following format:
 `user_id,review_count,average_rating,useful_votes,fans`
+
+The above result contains different figures. The next step will be converting the figures into three user reputation level beginner, intermediate and advanced. This reputation will be used as a weight for sorting the recommendation.
