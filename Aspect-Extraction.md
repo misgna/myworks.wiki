@@ -15,3 +15,7 @@ As it is shown in the [result](https://github.com/misgna/myworks/blob/master/fre
 `time, restaurant, order, thing, service, men, food, place, staff, price`
 
 But there are more features to be added to the above list. The first approach it to lower the minimum support.
+
+
+
+[Next](https://github.com/misgna/myworks/wiki/Aspect(Dish-names)-Extraction) 
