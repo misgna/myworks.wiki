@@ -1,1 +1,0 @@
-[next](https://github.com/misgna/myworks/wiki/Aspect-Extraction)
